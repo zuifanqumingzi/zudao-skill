@@ -1,0 +1,4 @@
+requests>=2.31.0
+opencv-contrib-python>=4.10
+anthropic>=0.40.0
+gmssl>=3.2          # 抖音 a_bogus 签名依赖（fetch_user_videos.py）
