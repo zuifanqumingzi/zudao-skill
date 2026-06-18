@@ -119,9 +119,9 @@ git clone https://github.com/zuifanqumingzi/zudao-skill ~/.claude/skills/zudao-s
 装好后，告诉你的 agent：
 
 ```
-用足道的视角帮我处理这个管理问题
-这个员工的情况，她会怎么说？
-切换到足道，我店里出了一件事
+<用足道skill的视角帮我处理这个管理问题
+<这个员工的情况，她会怎么说？
+<切换到足道skill，我店里出了一件事
 ```
 
 ---
@@ -222,4 +222,4 @@ zudao-skill/
 
 ---
 
-MIT License © [zuifanqumingzi](https://github.com/zuifanqumingzi)
+MIT License 随便用，随便改，随便蒸馏。
